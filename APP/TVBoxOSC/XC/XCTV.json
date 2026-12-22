@@ -7,7 +7,7 @@
 	"sites":[
 
 
-{"key":"小学","name":"🅱️小学┃1109","type":3,"api":"csp_Bili","searchable":0,"quickSearch":0,"filterable":1,"style":{"type":"rect","ratio":1.433},"ext":{"json":"https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/main/json/小学课堂.json","commonConfig":"https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json","cookie":""}},
+{"key":"小学","name":"🅱️小学┃1222","type":3,"api":"csp_Bili","searchable":0,"quickSearch":0,"filterable":1,"style":{"type":"rect","ratio":1.433},"ext":{"json":"https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/main/json/小学课堂.json","commonConfig":"https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json","cookie":""}},
 {"key":"初中","name":"🅱️初中","type":3,"api":"csp_Bili","searchable":0,"quickSearch":0,"filterable":1,"style":{"type":"rect","ratio":1.433},"ext":{"json":"https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/main/json/初中课堂.json","commonConfig":"https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json","cookie":""}},
 {"key":"高中","name":"🅱️高中","type":3,"api":"csp_Bili","searchable":0,"quickSearch":0,"filterable":1,"style":{"type":"rect","ratio":1.433},"ext":{"json":"https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/main/json/高中课堂.json","commonConfig":"https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json","cookie":""}}
 ],
@@ -69,14 +69,14 @@
 {"name": "🔫️┃锋哥xTV「直播」","type": 0,"url": "https://github.com/franksun1211/TVBOX/raw/main/APP/TVBoxOSC/XC/午夜剧场.txt","playerType":1},
 {"name": "📱┃GE6X「直播」","type": 0,"url": "https://raw.githubusercontent.com/ge6bu6/1/refs/heads/main/A.txt","playerType":1},
 {"name": "🚣🏻┃CLUNTOP「直播」","type": 0,"url": "https://github.com/cluntop/tvbox/raw/main/lib/iptv.txt","playerType":1},
-
+{"name": "🚣🏻┃awesome-zhuiju-free「直播」","type": 0,"url": "https://pan.vma.cc/down.php/f83b92a24d61858666f13c5db938a292.txt","playerType":1},
 {"name": "🖨️┃judy「4GTV」","type": 0,"url": "https://raw.githubusercontent.com/judy-gotv/iptv/main/4gtv.m3u","playerType":1},
 {"name": "🖨️┃judy「Litv」","type": 0,"url": "https://raw.githubusercontent.com/judy-gotv/iptv/main/litv.m3u","playerType":1},
 {"name": "🖨️┃FGBLH「夜色」","type": 0,"url": "https://github.com/natasha520/FGBLH/raw/main/AV/夜色.m3u","playerType":1},
 
 {"name": "🖨️┃fleung「sino」","type": 0,"url": "https://github.com/fleung49/star/raw/main/sino","playerType":1},	   
 {"name": "📱┃ZWRT1126「直播」","type": 0,"url": " https://github.com/zwrt/IPTV/raw/Files/IPTV.m3u","playerType":1},
-//{"name": "🚣🏻┃全国地区「直播」","type": 0,"url": "https://iboxfree.neocities.org/555.txt","playerType":1},
+
 //{"name": "🐬┃综合「直播」","type": 0,"playerType": 2,"url": "https://ds65.tv1288.xyz","ua": "bingcha/1.1 (mianfeifenxiang) "},	   
 {"name": "📱┃飞扬咪咕「直播」","type": 0,"url": "https://l.gmbbk.com/upload/39183918.txt","playerType":1},
 {"name": "🚣🏻┃全国地区「直播」","type": 0,"url": "https://iboxfree.neocities.org/555.txt","playerType":1},
