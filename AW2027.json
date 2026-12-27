@@ -2,10 +2,10 @@
   "spider": "https://github.com/ls125781003/tbapi1/raw/main/AW/spider.jar",
   "wallpaper": "http://bobohome.ignorelist.com:20247/bing",
     "logo": "https://github.com/franksun1211/TVBOX/raw/main/sun.jpg",
-    "notice": "🍉[AW2027JJ]1211🍉",
+    "notice": "🍀🍉[AW2027JJ]1227🍉🍀",
   "sites": [
     {
-      "name": "✨豆瓣✨┃1211更新👑",
+      "name": "✨豆瓣✨┃1227更新👑",
       "key": "Douban",
       "type": 3,
       "api": "csp_DoubanAmns",
@@ -50,7 +50,7 @@
       "api": "csp_AppGhg",
       "searchable": 1,
       "quickSearch": 1,
-"jar": "https://github.com/ls125781003/tbapi1/raw/main/MYE/spider.jar",
+      "jar": "https://github.com/ls125781003/tbapi1/raw/main/MYE/spider.jar",
       "filterable": 1,
       "ext": "AYr9F7AdUNpxxaMgCJt9gAPT8QvrTqyZsZ/xpbyT3J0nHUzUdZ2B+yBSi22lsd4bvtxMgZD1L6+vSvAGsQknqmmjJrYKpVx/HEqmS1KsH554"
     },    
