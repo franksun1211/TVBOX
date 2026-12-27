@@ -566,16 +566,6 @@
       "searchable": 1,
       "changeable": 0
     },
-        {
-            "key": "AnimeXiFan",
-            "name": "🤡稀饭┃动漫🤡",
-            "type": 3,
-            "api": "csp_AnimeXiFanGuard",
-            "searchable": 1,
-            "changeable": 0
-        },
-        
- 
         
         {
             "key": "SportAiGuaZi",
