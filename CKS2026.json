@@ -3,11 +3,11 @@
 	
     "wallpaper": "http://bobohome.ignorelist.com:20247/bing",
     "logo": "https://github.com/franksun1211/TVBOX/raw/main/sun.jpg",
-    "notice": "🌷🥝[CKS2026JJ]1126🥝🌷",
+    "notice": "🌻🥝[CKS2026JJ]1227🥝🌻",
     "sites": [
         {
             "key": "Douban",
-            "name": "✨豆瓣✨|1126更新👑",
+            "name": "✨豆瓣✨|1227更新👑",
             "type": 3,
             "api": "csp_NewDouBanGuard",
             "indexs": 1,
@@ -77,13 +77,21 @@
 			"jar": "https://github.com/ls125781003/tbapi1/raw/main/XS/spider.jar",
             "api": "csp_AnimeXifan"
         },
-		{
+		/*{
             "key": "赏月",
             "name": "赏月✨┃动漫",
             "type": 3,
 			  "jar": "https://github.com/ls125781003/tbapi1/raw/main/XS/spider.jar",
             "api": "csp_AnimeTsukimi"
-        }, 
+        },*/ 
+		 {
+      "key": "AnimeVivyTV",
+      "name": "🥇💢✨微微┃动漫",
+      "type": 3,
+      "api": "csp_AnimeVivyTVGuard",
+      "searchable": 1,
+      "changeable": 0
+    },
 		{
             "key": "AnimeCiYuanCheng",
             "name": "🥇💢✨次元┃动漫",
@@ -101,7 +109,7 @@
       "searchable": 1,
       "changeable": 0
     },*/
-		{"key": "魔都","name": "🥇💢魔都✨","type": 0,"api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/","searchable": 0,"changeable": 0,"categories":["国产动漫","日韩动漫","欧美动漫","港台动漫","动漫电影","里番动漫"]},
+		{"key": "魔都","name": "🥇💢魔都✨","type": 0,"api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list","searchable": 0,"url": "https://www.modujiexi66.com/?url=","changeable": 0,"categories":["国产动漫","日韩动漫","欧美动漫","港台动漫","动漫电影","里番动漫"]},
 /*{
       "key": "AnimeGiriGiri",
       "name": "🥇💢GiriGiri爱✨｜动漫",
@@ -261,8 +269,7 @@
         //{"key":"永乐","name":"🥇嗷嗚永乐✨","type":3,"api":"https://github.com/franksun1211/TXT/raw/main/TVbox/VS194-SU147/drpy_js/永乐.py","searchable":1,"filterable":0,"changeable":0,"jar": "https://github.com/franksun1211/TXT/raw/main/TVbox/VS194-SU147/yt.jar"},
 
        // {"key":"嗷呜金牌影院","name":"🥇嗷呜荐片✨","type":3,"api":"https://tvbot.dpdns.org/py_jinpai.py","searchable":1,"filterable":0,"changeable":0,"jar": "https://github.com/franksun1211/TXT/raw/main/TVbox/VS194-SU147/yt.jar"},	
-
- {
+{
       "key": "WexHanXiaoQuan",
       "name": "💥韩剧┃秒播💥",
       "type": 3,
@@ -276,6 +283,15 @@
       "name": "💥瓜子┃秒播💥",
       "type": 3,
       "api": "csp_WexAiGuaZiGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "WexAiGuLu",
+      "name": "💥咕噜┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiGuLuGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0
@@ -321,6 +337,24 @@
       "name": "💥贱片┃秒播💥",
       "type": 3,
       "api": "csp_WexAiJianPianGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "WexAiPingGuo",
+      "name": "💥苹果┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiPingGuoGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "WexAiJuZhi",
+      "name": "💥橘汁┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiJuZhiGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0
