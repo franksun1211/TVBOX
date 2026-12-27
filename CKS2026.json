@@ -109,8 +109,10 @@
       "searchable": 1,
       "changeable": 0
     },*/
-		{"key": "魔都","name": "🥇💢魔都✨","type": 0,"api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list","searchable": 0,"url": "https://www.modujiexi66.com/?url=","changeable": 0,"categories":["国产动漫","日韩动漫","欧美动漫","港台动漫","动漫电影","里番动漫"]},
-/*{
+	{"key": "魔都","name": "🥇💢魔都┃动漫","type": 0,"api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/","searchable": 0,"changeable": 0,"categories":["国产动漫","日韩动漫","欧美动漫","港台动漫","动漫电影","里番动漫"]},
+
+		
+		/*{
       "key": "AnimeGiriGiri",
       "name": "🥇💢GiriGiri爱✨｜动漫",
       "type": 3,
